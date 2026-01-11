@@ -1,0 +1,12 @@
+h1{
+    font-size: 10vw; /* 10vw viewport width mtlb view screen ka 10% size
+                        10vh viewport height mtlb view screen ka 10% size */
+    font-weight: 100; /*Boldness*/
+    font-style: oblique;
+    font-variant: small-caps;
+}
+p{
+    line-height: 15px;
+    word-spacing: 5px;
+    text-transform: uppercase;
+}

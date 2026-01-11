@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Audio file kese atach karte hain-->
+    <audio src="./check.mp3" controls></audio><!--method 1-->
+
+    <audio controls>
+        <source src="./Jaadugar.mp3"><!--method 2-->
+        <source src="./check.mp3">
+        songs are not loaded  <!--error message for just in case if there will be an issue-->
+    </audio>
+
+
+    <!--how to atach video file-->
+    <video src="./hawa.MP4" height="400" width="250" controls></video> <!--first method-->
+
+    <video controls height="400" width="250" autoplay muted>
+        <source src="./hawa.MP4">  <!--second method-->
+    </video>
+
+
+    <!--how to atach youtube video-->
+    <!--iframe is used for this-->
+    <iframe src="https://www.youtube.com/embed/njX2bu-_Vw4" frameborder="0" allowfullscreen></iframe>
+    <!--the fromate shouldbe this delete the text before watchid in last and writr embed/ istead
+    https://www.youtube.com/embed/videoid-->
+
+    <!--iframe can also be used for calling and displaying another code also-->
+    <iframe src="../Day8/first.html"></iframe>
+</body>
+</html>

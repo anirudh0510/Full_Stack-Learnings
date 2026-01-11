@@ -1,0 +1,27 @@
+.container{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.box{
+    background-color: yellow;
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    /* ise margin dete same hamne notice kia ki parent ke pehle aur last child ko topse margin ni milra vo collapse hora hai , pr baki ke children ko proper milegi har direction se  */
+    box-shadow:  5px -15px 2px 10px black;/*box-shadow: (inset)(horizontal)(verictal)(blur)(spread-radius)(color)*/
+    transition-property: background-color;
+    transition-duration: 2s;
+    transition-timing-function: linear;
+    transition-delay: 1s;
+    /* iska shorthand notation bhi hota hai , homework */
+}
+.box:hover{
+    background-color: red;
+    width: 80px;
+}

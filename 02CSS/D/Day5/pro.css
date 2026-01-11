@@ -1,0 +1,26 @@
+body ,.a,.d,.b,.c {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+margin-right: -4px;
+margin-top: -4px;
+    
+}
+.a,.c{
+    display:inline-block;
+    height:40vh;
+    width: 50vw;
+    background-color:red;
+}
+.b,.d{
+    display: inline-block;
+    height:40vh;
+    width: 40vw;
+    background-color:red;
+    margin-left: 10vw;
+}
+
+
+.c,.d{
+    margin-top: 20vh;
+}

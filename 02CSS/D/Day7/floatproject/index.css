@@ -1,0 +1,13 @@
+.img1{
+    height: 300px;
+    width: auto;
+    float: right;
+    margin-left: 10px;
+}
+.img2{
+    height: 300px;
+    width: auto;
+    float: left;
+    margin-right: 10px;
+}
+/*ab dono images ke bich ka space use hoga aur waha pe text ayega*/

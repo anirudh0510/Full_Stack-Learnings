@@ -1,0 +1,29 @@
+/* COLOR CSS
+
+1.name ke sath*/
+h1{
+    color: rgb(12, 89, 2);  /*change by rgb*/
+    background-color: antiquewhite;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* ye comma ke bad alag alag likhe hain iska mltb ki agar pehla na chala system me to agla chaljaye*/
+    font-size: 80px; /* font sizes-px,em,rem,vh*/
+    /* em mtlb mere parent ke respect me mera size kitna bada hoga
+       rem mtlb root ke hisabse change , root mtlb html , har browser ka alag hota hai mostly 16 px hi hota hai
+       % me bhi parent ke hisabse karta hai */
+}
+ul{
+    color: #156290; /*Hexadecimal*/
+
+}
+body{
+    background-image: url(./uwp1081114.jpeg);
+    background-size:cover ;
+    background-repeat:no-repeat;
+}
+
+p{
+    color:hsl(40, 30%, 60%);  /*HSL*/
+}
+
+h3{
+    color: rgba(45, 78, 220,1);/* rgba me 'a' mtlb ALPHA it is used for transparacy whose value range is (0-1)*/
+}

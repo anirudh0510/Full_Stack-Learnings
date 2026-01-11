@@ -1,0 +1,26 @@
+.card{
+    width: 30 vw;
+    height: 30 vw;
+    background-color: aquamarine;
+    border: 5px green solid;
+    padding: 10px;
+    margin: 20px 20px 20px 20vw; /* top,right,bottmom,left*/
+}
+body{
+    background-color: blanchedalmond;
+}
+h2{
+    color: olivedrab;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+.card:hover{
+    background-color: pink;
+
+    transform:scale(1.04);
+}

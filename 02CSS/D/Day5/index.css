@@ -1,0 +1,19 @@
+.first{
+    background-color: orange;
+    height: 200px;
+    width: 150;
+}
+.second{
+    background-color: chartreuse;
+    height: 200px;
+    width: 150 px;
+    margin: 40px;
+}
+span{
+    background-color: blue;
+    height: 200px;
+    width: 150px; /*apan inline element hai to isko me kuch bhi change ni de sakta ..isiliye height and width ni lagri */
+    margin: 40px; /*margin horizontal ni ho sakta inline elements me , par vertical margin possible hai */
+   /* display: block;*//* par agar isme display:block likhdiya to ye block element ki tarah behave karne lagega*/
+    display: inline-block;/*this is hybrid way , it will behave as inline but could give height and width to it*/
+  }

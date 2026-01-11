@@ -1,0 +1,32 @@
+.container{
+    background-color: aqua;
+    margin-left: 200px;
+    margin-top: 150px;
+    position: relative;
+}
+.box{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+.box1{
+    background-color: red;
+}
+.box2{
+    background-color: greenyellow;
+    position: relative;/*relative position not just work simpply by this command , it needs 4 functionalities with it inorder to move (top,left,right,bottom) and it will move with espect to its original position not with respect to view screen */
+    top: 30px;
+    left: 30px;
+}
+.box3{
+    background-color: gray;
+    position: absolute;/*this will work acc to its parent or its grandparent , last choice=view port if no parent mentions its positions */
+    top: 20px;
+    left: 20px;
+}
+.box4{
+    background-color: orangered;
+    position: fixed;
+    top: 40px;
+}

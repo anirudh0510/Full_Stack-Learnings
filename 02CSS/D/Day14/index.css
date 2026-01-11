@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+h2{
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    padding: 5rem;
+    height: 100%;
+    width: 100%;
+    background-color: grey; 
+    display: grid;
+    /* grid-template-columns: 200px 200px 200px; iska mtlb 3 colums chahiye 200-px ke */
+    /* fraction */
+    grid-template-columns: 1fr 1fr 1fr;
+    /* rows mention karo ya na karo , vo automatically impleent karta rehege  to bas colmn mention karne se hi akam chaljayega */
+    /* grid-template-rows: 200px 200px; iska mtlb 2 row chahiye 200-px ki */
+    /* fraction method for rows also */
+    /* grid-template-rows: 1fr 1fr 1fr; */
+    gap: 1rem; /*gap,row-gap,column-gap*/
+}
+.Box{
+    background-color: orange;
+    border: 0.5rem solid black;
+    font-size: 2rem;
+}
+.header,.footer{
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.Sidebar{
+    /* grid-row-start: 2;
+    grid-row-end: 5; */
+    
+    /* isika shorthand notion ye hai :- */
+    grid-row: 2/4;
+}
+.Box3{
+    grid-column: 2/4;
+}

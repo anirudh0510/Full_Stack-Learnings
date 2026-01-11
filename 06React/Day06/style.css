@@ -1,0 +1,23 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#root{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.first{
+    background-color: black;
+    color: lime;
+    height: 200px;
+    width: 200px;
+    text-align: center;
+}
+button{
+    margin: 10px;
+}

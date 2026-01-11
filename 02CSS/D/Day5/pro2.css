@@ -1,0 +1,8 @@
+.circle{
+    background-color: red;
+    height: 60vh;
+    width:60vh;
+    border-radius: 100%;
+    margin: auto;/*margin auto ka mtlb vo horizontally usko centre me place kardega*/
+    margin-top: 20vh;
+}

@@ -1,0 +1,30 @@
+h2{
+    background-color: aqua;
+    width: 40vh;
+    height: 7vh;
+    border-width:5px;
+    border-style: solid;
+    border-color: brown;
+    border-radius: 15px;
+    padding: 10px 20px 30px;
+}
+ul{
+    background-color: blueviolet;
+    /* shortcut for border code*/
+    border: 5px brown solid ;
+}
+h4{
+    width: 150px;
+    background-color: plum;
+    border-left-width: 10px;
+    border-color: black;
+    border-style: solid;
+}
+p{
+    background-color: aquamarine;
+    border-width: 5px;
+    border-color: black;
+    border-style: groove;
+    padding: 15px;
+    margin: 100px;
+}

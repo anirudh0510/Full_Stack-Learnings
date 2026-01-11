@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+.Box{
+    height: 200px;
+    width: 200px;
+    background-color: orange;
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation-name: movement;
+    /* hamesha animation ko ek name dena hai fir "@keyframes "me usko jake uspe code karna hai */
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: 5;
+    animation-direction: alternate;
+    animation-fill-mode:unset;
+    position: relative;
+}
+@keyframes movement{
+    /* initial position */
+    from{
+        /* we can also use transform and translate and alll in this */
+        top: 0px;
+        left: 0px;
+    }
+    /* final position */
+    to{
+        top: 0px;
+        left: 800px;
+    }
+}

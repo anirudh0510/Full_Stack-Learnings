@@ -1,0 +1,1 @@
+theoruy . go through notes

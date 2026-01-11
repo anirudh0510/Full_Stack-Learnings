@@ -1,0 +1,38 @@
+.container{
+    display: flex;
+    background-color: aqua;
+    height: 700px;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    margin: 10px;
+}
+.box1{
+    background-color: red;
+    /*flex-shrink: 2;*/ /*jitni jyada shrink ki value , utni jaldi vo shrink hoga display ko kam karne me*/
+    /*align-self: flex-end;*/
+}
+.box2{
+    background-color: blue;
+    /*flex-grow: 1;*/
+    /*flex-basis: 300px;*/ /*main asixs ko taraf width ko bada dega*/
+}
+.box3{
+    background-color: green;
+    /*order:-1 *//*-1;*/   /*hamne box 3 ka order -1 deke pehle pe leayee
+                order defines the order of the element
+                default order:0; hota hai*/
+    /*align-self: flex-start;*//*agar hame alag se singularly ek item ko align-item wali command ko override karte hue koi command deni hai to align-self ka use hota hai*/
+    flex: 2 2 200PX; /*flex:[flex-grow][flex-shrink][flex-basis];*/
+}
+.box4{
+    background-color: yellow;
+}
+/* @merdiaquery */
+/*dekstop*/    
+/* Tablet */
+/* Mobile */

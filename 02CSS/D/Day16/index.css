@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    background-color: wheat;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.Box{
+    height: 200px;
+    width: 200px;
+    background-color: orange;
+    font-size: 4rem;
+    border: 4px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: linear;
+   
+}
+.Box:hover{
+    /* transform: translate(-400px,300px); */
+    /* transform: scale(2,3); */
+    /* transform: rotate(45deg); */
+    /* transform: skew(40deg); */
+    /* transform: translate(200px,300px) scale(2) rotate(-50deg) skew(-20deg); */
+    transform: rotate(50deg);
+    transform-origin: bottom;
+}
+/* single translate :x-axis */
+/* double translate: x-axis,y-axis */
+/* x-positive=right , ive=left and same for y-axis */
+/* scale single value=it will inx in x-axis and length wise also if double values are given */
+/* rotate clockwise or anticlockwise rotate karta hai */
+/* skew tilt karta hai */

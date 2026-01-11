@@ -1,0 +1,30 @@
+h1{
+    color: brown;
+    background-color: aqua;
+    text-align: center;
+}
+/* text-align:left,right,center,justify {justify spacing last wagarah se same kardeta hai} */
+/* aur text-align center <h1> ya <p> ya koi bhi tag ko center nahi krta vo uske content ko center karta hai bas */
+p{
+    text-align-last: right;
+    /* ye last wali line ka alignment set karata hai */
+}
+h2{
+    direction: rtl; /*right to left or left to right */
+    /* kiss side se likhna chalo karna hai vo ye batata hai, aur read bhi ulta hi karta hai */
+    unicode-bidi: bidi-override;
+    /* ye ulta kardeta hai ..ulta karke likhdega */
+}
+span{
+    vertical-align: sub;
+    /* kisim se uper niche khelna hai to ye use hota hai  */
+    text-decoration: line-through;
+    text-decoration-color: aqua;
+}
+h3{
+    text-indent: 50px;
+    letter-spacing: 5px;
+    line-height: 2px;
+    word-spacing: 50px;
+    text-shadow: 5px 5px;
+}

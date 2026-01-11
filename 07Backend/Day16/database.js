@@ -1,0 +1,39 @@
+const mongoose = require("mongoose");
+
+async function main() {
+  await mongoose.connect(
+    "mongodb+srv://coderArmy9:Hunter%409Bhai@codingadda.4ugikcf.mongodb.net/Bookstore"
+  );
+
+  const userSchema = new mongoose.Schema({
+    name: String,
+    age: Number,
+    city: String,
+    gender: String,
+  });
+
+  const User = mongoose.model("user", userSchema);
+
+  const user1 = new User({
+    name: "Rohit",
+    age: 20,
+    city: "dwarka",
+    gender: "Male",
+  });
+  await user1.save();
+
+  await User.create({ name: "Mohan", city: "pakistan", age: 30 });
+
+  await User.insertMany([
+    { name: "Ipsita", age: 18 },
+    { age: 25, gender: "Male" },
+  ]);
+
+  const ans = await User.find({});
+  console.log(ans);
+
+  const result = await User.find({ name: "Rohit" });
+  console.log(result);
+}
+
+module.exports = main;
